@@ -1,0 +1,28 @@
+# Core dependencies for the Threat Intelligence Agent
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Google ADK dependencies (these should be installed separately)
+# google-adk-agents
+# google-genai
+
+# Additional useful packages for threat intelligence
+beautifulsoup4>=4.12.0  # For web scraping if needed
+lxml>=4.9.0             # XML/HTML parsing
+pandas>=2.0.0           # Data analysis and manipulation
+numpy>=1.24.0           # Numerical computing
+pytz>=2023.3            # Timezone handling
+
+# Security and cryptography
+cryptography>=41.0.0    # Cryptographic operations
+hashlib-compat>=1.0.0   # Hash functions
+
+# Logging and monitoring
+loguru>=0.7.0           # Enhanced logging
+
+# Development and testing
+pytest>=7.4.0           # Testing framework
+pytest-cov>=4.1.0       # Coverage reporting
+black>=23.7.0           # Code formatting
+flake8>=6.0.0           # Code linting
+mypy>=1.5.0             # Type checking

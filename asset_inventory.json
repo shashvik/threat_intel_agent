@@ -1,0 +1,99 @@
+{
+  "organization": "Sample Organization",
+  "last_updated": "2024-01-15T10:30:00Z",
+  "assets": [
+    {
+      "id": "asset-001",
+      "name": "Production Web Server",
+      "type": "web_server",
+      "technology": "nginx",
+      "os": "ubuntu",
+      "version": "22.04",
+      "criticality": "high",
+      "environment": "production",
+      "cloud_provider": "aws",
+      "region": "us-east-1"
+    },
+    {
+      "id": "asset-002",
+      "name": "Database Cluster",
+      "type": "database",
+      "technology": "postgresql",
+      "version": "14.5",
+      "criticality": "critical",
+      "environment": "production",
+      "cloud_provider": "aws",
+      "region": "us-east-1"
+    },
+    {
+      "id": "asset-003",
+      "name": "Kubernetes Cluster",
+      "type": "container_orchestration",
+      "technology": "kubernetes",
+      "version": "1.28",
+      "criticality": "high",
+      "environment": "production",
+      "cloud_provider": "azure",
+      "region": "eastus"
+    },
+    {
+      "id": "asset-004",
+      "name": "Docker Registry",
+      "type": "container_registry",
+      "technology": "docker",
+      "criticality": "medium",
+      "environment": "production",
+      "cloud_provider": "gcp",
+      "region": "us-central1"
+    },
+    {
+      "id": "asset-005",
+      "name": "API Gateway",
+      "type": "api_gateway",
+      "technology": "nginx",
+      "criticality": "high",
+      "environment": "production",
+      "cloud_provider": "aws",
+      "region": "us-west-2"
+    },
+    {
+      "id": "asset-006",
+      "name": "Development Environment",
+      "type": "development_server",
+      "technology": "nodejs",
+      "version": "18.17",
+      "criticality": "low",
+      "environment": "development",
+      "cloud_provider": "aws",
+      "region": "us-east-1"
+    },
+    {
+      "id": "asset-007",
+      "name": "Chrome Browser",
+      "type": "browser",
+      "technology": "chrome",
+      "version": "latest",
+      "criticality": "medium",
+      "environment": "client",
+      "usage": "web_browsing"
+    },
+    {
+      "id": "asset-008",
+      "name": "Qix NPM Package",
+      "type": "npm_package",
+      "technology": "qix",
+      "criticality": "medium",
+      "environment": "development",
+      "usage": "javascript_library"
+    }
+  ],
+  "metadata": {
+    "total_assets": 8,
+    "critical_assets": 1,
+    "high_priority_assets": 3,
+    "medium_priority_assets": 3,
+    "cloud_providers": ["aws", "azure", "gcp"],
+    "client_technologies": ["chrome"],
+    "npm_packages": ["qix"]
+  }
+}
