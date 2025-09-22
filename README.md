@@ -39,7 +39,7 @@ threat_intel_agent/
 
 1. **Clone or navigate to the project directory**:
    ```bash
-   cd /Users/shashank/Desktop/Security/projects/threat_intel_agent
+   cd /Users/Desktop/Security/projects/threat_intel_agent
    ```
 
 2. **Install Python dependencies**:
